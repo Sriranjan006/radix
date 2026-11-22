@@ -1,0 +1,13 @@
+key,value
+compiler,16.2.0
+key_bits,32
+logical_processors,16
+omp_max_threads,16
+OMP_PROC_BIND,close
+OMP_PLACES,cores
+par_cutoff,65536
+repeats,20
+memory_repeats,3
+data_seed,12345
+order_seed,12346
+timing_mode,sorting_only (input copy outside timer)
